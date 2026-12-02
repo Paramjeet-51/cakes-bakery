@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet MoodBaker | Cake Bakery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Sweet<span>MoodBaker</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Our Cakes</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="cart-btn" onclick="toggleCart()">
+                🛒 Cart (<span id="cart-count">0</span>)
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">BAKED WITH LOVE ❤️</p>
+            <h1>Life is Short,<br>Eat More <span>Cake!</span></h1>
+            <p>Freshly baked cakes made with love, happiness and the finest ingredients.</p>
+            <a href="#menu" class="main-btn">Explore Cakes →</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800" alt="Delicious chocolate cake">
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <div>
+            <p class="tagline">OUR STORY</p>
+            <h2>Made Fresh, Served with Love!</h2>
+            <p>We create delicious cakes for your special moments. Every cake is freshly prepared using quality ingredients to make your celebrations sweeter.</p>
+        </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="menu" id="menu">
+        <div class="section-heading">
+            <p class="tagline">OUR COLLECTION</p>
+            <h2>Explore Our Delicious Cakes</h2>
+            <p>Find your favourite cake and make every moment special.</p>
+        </div>
+
+        <input type="text" id="search" placeholder="🔍 Search your favourite cake...">
+
+        <div class="categories">
+            <button class="category active" onclick="filterCakes('All', this)">All</button>
+            <button class="category" onclick="filterCakes('Chocolate', this)">Chocolate</button>
+            <button class="category" onclick="filterCakes('Fruit', this)">Fruit</button>
+            <button class="category" onclick="filterCakes('Special', this)">Special</button>
+        </div>
+
+        <div class="cake-container" id="cake-container"></div>
+    </section>
+
+    <!-- Cart -->
+    <div class="cart-overlay" id="cart-overlay" onclick="toggleCart()"></div>
+
+    <aside class="cart-panel" id="cart-panel">
+        <div class="cart-header">
+            <h2>Your Cart 🛒</h2>
+            <button onclick="toggleCart()">✕</button>
+        </div>
+
+        <div id="cart-items"></div>
+
+        <div class="cart-footer">
+            <h3>Total: ₹<span id="cart-total">0</span></h3>
+            <button class="checkout-btn" onclick="checkout()">Order Now</button>
+        </div>
+    </aside>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <p class="tagline">GET IN TOUCH</p>
+        <h2>Let's Make Your Day Sweeter!</h2>
+        <p>Have a special cake in mind? Contact us today.</p>
+        <a href="https://moodbaker.com/" class="main-btn">Contact Us</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>Sweet<span>MoodBaker</span></h2>
+        <p>Made with ❤️ for cake lovers.</p>
+        <p>© 2026 Sweet MoodBaker. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
